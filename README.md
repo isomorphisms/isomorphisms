@@ -1,23 +1,10 @@
-I get to have it *all*, my way. My operating system. My language. My keyboard. My machine instructions. [My idea of clarity.](what-im-excited-about.md)
-
-Some things I want on my $60 Miro A1
-
-- [the programming keyboard we always needed](programmers-keyboard.md)
-- a [“pensieve” browser](semantic-operating-system.md) which saves what you *intend* to read, to disk
-- my favorite [command line tools](lots-of-useful-command-line-utilities-lots-of-useful-phone-utilities-all-free.md), compiled with a smaller tool chain, owned by me
-- [apps smaller than the totality of all Russian literature](apps-should-be-smaller-than-the-totality-of-all-russian-literature.md)
-
-And I want to be able to [cross the GCC divide at will](compilers.md). If I’ve already calculated the colour table, why should your phone have to do it all over again?
-
-[ICK](https://github.com/isomorphisms/ICK) · [Idriç](https://github.com/isomorphisms/Idric) · [FPGA grep](fpga-grep.md) · [Where I put everything](projects.md)
-
 ## runnable programs
 
-I want the moving pictures in Harry Potter. I want to be able to play with some of the mathematics you’d ordinarily have to go to graduate school to see. Most of the time I’m happy to watch the movie. But at some point I want to say, hang on, go back a little bit. Let *me* move that pole.
+[Compilers and assembly](compilers.md) · [Other work](#other-work) · [Project directory](projects.md)
 
 ### Wegert
 
-What does a zero look like? A pole? Drag one on top of the other. Where did the colours go? [Watch the demonstration](https://github.com/isomorphismes/wegert/blob/main/rendered_images/add-and-drag-two-zeros-and-two-poles.mp4?raw=1).
+Move the zeros and poles of a complex function and watch its phase portrait change. [Watch the demonstration](https://github.com/isomorphismes/wegert/blob/main/rendered_images/add-and-drag-two-zeros-and-two-poles.mp4?raw=1).
 
 [![Wegert demo](https://raw.githubusercontent.com/isomorphismes/wegert/main/rendered_images/add-and-drag-two-zeros-and-two-poles-preview.gif)](https://github.com/isomorphismes/wegert/blob/main/rendered_images/add-and-drag-two-zeros-and-two-poles.mp4?raw=1)
 
@@ -29,7 +16,7 @@ Elias Wegert developed this phase-portrait approach. His [*Complex Beauties* cal
 
 ### Spinor
 
-Turn the middle through 360°. It’s back where it started. What’s the matter with the belts? Give it *another* turn. [Watch the demonstration](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-4pi-demo.mp4).
+The belt trick. Compare a rotation through 2π with one through 4π. [Watch the demonstration](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-4pi-demo.mp4).
 
 [![Spinor 0 → 2π → 4π animation](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-4pi-demo-preview.gif)](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-4pi-demo.mp4)
 
@@ -41,7 +28,7 @@ Jason Hise created the distinctive six-belt [*Belt Trick*](https://commons.wikim
 
 ### Algebraic Variety Explorer
 
-One equation in three unknowns. Here’s what the answers look like. [Watch the demonstration](media/algebraic-variety-explorer-demo.mp4).
+Graph the real solutions of a polynomial equation in three variables. [Watch the demonstration](media/algebraic-variety-explorer-demo.mp4).
 
 [![Algebraic Variety Explorer demo](media/algebraic-variety-explorer-demo-preview.gif)](media/algebraic-variety-explorer-demo.mp4)
 
@@ -53,7 +40,7 @@ Christian Stussak wrote the original Java `jsurf` ray tracer for [IMAGINARY's SU
 
 ### Pauli
 
-Go round the hydrogen atom and have a look at the 2pₓ orbital from the other side. The phone’s CPU draws this one. [Watch the demonstration](https://github.com/isomorphismes/pauli/blob/main/media/pauli-2px-turntable.mp4?raw=1).
+A view of the hydrogen 2pₓ orbital from a moving camera, rendered on the phone’s CPU. [Watch the demonstration](https://github.com/isomorphismes/pauli/blob/main/media/pauli-2px-turntable.mp4?raw=1).
 
 [![Pauli 2pₓ orbital camera turntable](https://raw.githubusercontent.com/isomorphismes/pauli/main/media/pauli-2px-turntable-preview.gif)](https://github.com/isomorphismes/pauli/blob/main/media/pauli-2px-turntable.mp4?raw=1)
 
@@ -61,7 +48,7 @@ Inspired by Dean Dauger’s [*Atom in a Box*](https://daugerresearch.com/orbital
 
 ### Fourier Voice / Florence Nightingale
 
-What did Florence Nightingale sound like? And what did she *look* like, Fourier transformed? The movie uses a recording. On the phone you can try it with your own voice. [Watch the movie](https://raw.githubusercontent.com/isomorphismes/Fourier-sound/refs/heads/experiments/nightingale-fourier-movie/media/florence-nightingale-fourier-voice.mp4).
+Fourier Voice displays the changing spectrum of sound from the microphone. This demonstration uses a recording of Florence Nightingale. [Watch the movie](https://raw.githubusercontent.com/isomorphismes/Fourier-sound/refs/heads/experiments/nightingale-fourier-movie/media/florence-nightingale-fourier-voice.mp4).
 
 [![Florence Nightingale Fourier Voice animated preview](https://raw.githubusercontent.com/isomorphismes/Fourier-sound/refs/heads/experiments/nightingale-fourier-movie/media/florence-nightingale-fourier-voice-preview.gif)](https://raw.githubusercontent.com/isomorphismes/Fourier-sound/refs/heads/experiments/nightingale-fourier-movie/media/florence-nightingale-fourier-voice.mp4)
 
@@ -78,5 +65,15 @@ What did Florence Nightingale sound like? And what did she *look* like, Fourier 
 <!-- software-release:accelerometer:end -->
 
 A small native ARMv7/Thumb program, no application DEX. [Sensor code](https://github.com/Ashtray-Archer/utilities-android-phone-user/blob/main/accelerometer/android/android_accelerometer.c)
+
+## other work
+
+- [the programming keyboard we always needed](programmers-keyboard.md)
+- [small programs](apps-should-be-smaller-than-the-totality-of-all-russian-literature.md) that run on a $60 Miro A1
+- a [“pensieve” browser](semantic-operating-system.md) which saves what you *intend* to read, to disk
+- rewriting [favorite command line tools](lots-of-useful-command-line-utilities-lots-of-useful-phone-utilities-all-free.md) to compile with a smaller tool chain, owned by me
+- hooking those tools up to the rest of the operating system
+- [crossing the GCC divide at will](compilers.md) with [ICK](https://github.com/isomorphisms/ICK) and [Idriç](https://github.com/isomorphisms/Idric)
+- [FPGA grep](fpga-grep.md)
 
 [More mathematical games](mathematics-games.md) · [Projects, notes and organizations](projects.md)

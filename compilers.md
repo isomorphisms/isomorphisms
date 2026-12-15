@@ -1,21 +1,21 @@
 # Crossing the GCC divide at will
 
-Say I’ve gone to the trouble of calculating a table of colours for [Wegert](README.md#wegert). Why should your telephone have to do it again every time you start the program?
+[ICK](https://github.com/isomorphisms/ICK) is derived from GCC. With [Idriç](https://github.com/isomorphisms/Idric) I can also try [writing DEX directly](https://github.com/isomorphisms/android-NDK/tree/main/dex) for Android.
 
-I could put the table in a file and ship it with the program. I could put it in the read-only data in a native library. If I’m writing the DEX file myself, what would it cost to put it there?
+I want to know where in the compiler a particular decision gets made, so I can change it.
 
-I’d like to try the same thing with a trie for matching URLs. How much of the trie does Android have to read before I can look up *one* URL? Does ART end up constructing the whole thing in memory anyway?
+## Colour tables and tries
 
-## Where do I get to make that decision?
+Suppose the colours for a phase portrait are tabulated at compile time. Where should the table go? In the DEX file, in the read-only data of a native library, or in a separate file?
 
-With [ICK](https://github.com/isomorphisms/ICK) I get to go into GCC and change it. With [Idriç](https://github.com/isomorphisms/Idric) I can try going around it altogether, e.g. by [writing DEX directly](https://github.com/isomorphisms/android-NDK/tree/main/dex).
+For a large trie of URLs the distinction between storing the data and using it gets more interesting. How much of the trie has to be read, copied or reconstructed to look up a single URL?
 
-I’d like to follow the table all the way from the program I wrote to the instructions the phone executes. Where did the compiler decide how to represent it? Can I change my mind there? Then I can time the first lookup, count the bytes in the APK and see how much memory the program actually uses.
+I’d like to compare the size of the APK, the time to the first lookup and the memory in use after that lookup on the same phone.
 
-## How much English would it take to say what one instruction does?
+## English Major C
 
-Which register? Which address? What was there before? What’s there afterwards? Which instruction do you do next?
+Can you specify a machine instruction in a complete English sentence, precisely enough to assemble it?
 
-[English Major C](https://github.com/isomorphisms/English-major-C) is an experiment in answering these questions in complete sentences, precisely enough to compile them. So far the English-to-ARM Thumb compiler covers a small subset.
+[English Major C](https://github.com/isomorphisms/English-major-C) describes changes to registers, memory and the execution index. The first compiler handles a small subset of ARM Thumb instructions.
 
-[Other projects](projects.md)
+[Project directory](projects.md)

@@ -1,6 +1,6 @@
-# Where things are
+# Projects and organizations
 
-[Programs and movies](README.md#runnable-programs) · [What I'm excited about](what-im-excited-about.md)
+[Runnable programs](README.md#runnable-programs)
 
 ## Organizations
 
