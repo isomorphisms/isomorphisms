@@ -4,7 +4,7 @@ Input design and parser design can move together. If a symbol says what the oper
 
 - [i-thon](https://github.com/dilapidated-shed/ithon) is a Python experiment with assignment arrows.
 - [IR](https://github.com/isomorphisms/ir) is an R adaptation that accepts `←`, `→`, `λ`, `≟`, `÷`, and `⊗` while keeping ordinary R spellings available.
-- [Compact Math Keyboard](https://github.com/Ashtray-Archer/utilities-android-phone-user/tree/main/math-keyboard-sample) is the matching Android input experiment: put the useful symbols on keys instead of making the user reconstruct them from punctuation.
+- [Compact Math Keyboard](https://github.com/Ashtray-Archer/utilities-android-phone-user/tree/utilities-android-phone-user/math-keyboard-sample) is the matching Android input experiment: put the useful symbols on keys instead of making the user reconstruct them from punctuation.
 
 This is especially practical with AI-assisted coding. An agent can emit the intended spelling directly, while a human can type the same notation from a purpose-built keyboard. The experiment does not require persuading upstream Python or R to adopt the syntax first.
 

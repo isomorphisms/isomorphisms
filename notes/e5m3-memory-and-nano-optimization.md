@@ -10,7 +10,7 @@ Low precision is worth exploring because it makes each choice visible.
 
 ## Five formats with different contracts
 
-[ICK's current freestanding header](https://github.com/dilapidated-shed/ick/blob/main/ick/include/ick/imprecise.h) exposes five distinct types:
+[ICK's current freestanding header](https://github.com/isomorphisms/ick/blob/ick/ick/include/ick/imprecise.h) exposes five distinct types:
 
 | Name | Sign bits | Exponent bits | Fraction bits | Storage | Current policy |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -81,7 +81,7 @@ residual = observed − reference
 
 Relative residual is useful away from zero. Near zero it can be misleading; preserve absolute residual and raw values.
 
-For ICK's actual rules, see [docs/imprecise-types.md](https://github.com/dilapidated-shed/ick/blob/main/docs/imprecise-types.md) and [the residual sweep](https://github.com/dilapidated-shed/ick/blob/main/qualification/imprecise-types/residuals.c).
+For ICK's actual rules, see [docs/imprecise-types.md](https://github.com/isomorphisms/ick/blob/ick/docs/imprecise-types.md) and [the residual sweep](https://github.com/isomorphisms/ick/blob/ick/qualification/imprecise-types/residuals.c).
 
 ## A concrete 14 × 26 Jacobian
 
@@ -156,7 +156,7 @@ Before claiming a nano-optimization, record the actual target:
 
 Separate *documented fact*, *machine capability detection*, and *measured observation*. Do not invent undocumented per-core cache geometry or cycle counts.
 
-For ARMv7, [AAPCS32](https://github.com/ARM-software/abi-aa/blob/main/aapcs32/aapcs32.rst) defines the public call boundary. ICK's [ARMv7 NEON FFT qualification](https://github.com/dilapidated-shed/ick/blob/main/qualification/android-boundary/armv7-neon-fft.md) is an example of checking an actual four-lane SIMD lowering without claiming an arbitrary application is faster.
+For ARMv7, [AAPCS32](https://github.com/ARM-software/abi-aa/blob/main/aapcs32/aapcs32.rst) defines the public call boundary. ICK's [ARMv7 NEON FFT qualification](https://github.com/isomorphisms/ick/blob/ick/qualification/android-boundary/armv7-neon-fft.md) is an example of checking an actual four-lane SIMD lowering without claiming an arbitrary application is faster.
 
 The MIRO A1 Android target and a desktop NVIDIA GPU need separate evidence. A test run in an emulator does not fill the physical-phone row.
 
@@ -209,5 +209,5 @@ It works only when every arrow is checked. Do not generalize the format from squ
 
 - **Hiroyuki Ootomo and Akira Naruse**, *Custom 8-bit floating point value format for reducing shared memory bank conflict in approximate nearest neighbor search* (2023), [arXiv:2301.06672](https://arxiv.org/abs/2301.06672). The unsigned E5M3 storage concept and GPU shared-memory motivation come from this work.
 - **Open Compute Project**, [Microscaling Formats (MX) Specification](https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf). Its standard FP8/FP6 layouts are distinct from unsigned E5M3.
-- [ICK, low-precision types and qualification](https://github.com/dilapidated-shed/ick/blob/main/docs/imprecise-types.md). Contract and implementation facts above refer to this repository.
-- [ICK, compiler lines](https://github.com/dilapidated-shed/ick/blob/main/docs/compiler-lines.md). Divergent numeric policy belongs to IDK rather than being silently attributed to ordinary upstream D.
+- [ICK, low-precision types and qualification](https://github.com/isomorphisms/ick/blob/ick/docs/imprecise-types.md). Contract and implementation facts above refer to this repository.
+- [ICK, compiler lines](https://github.com/isomorphisms/ick/blob/ick/docs/compiler-lines.md). Divergent numeric policy belongs to IDK rather than being silently attributed to ordinary upstream D.

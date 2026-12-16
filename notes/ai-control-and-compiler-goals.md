@@ -80,7 +80,7 @@ The current ICK umbrella contains distinct technical lines. Do not describe all 
 - **IDK** is the deliberately divergent personal language/compiler line. It may change semantics, use Unicode syntax, and experiment with operation-specific precision or specialized geometry.
 - **dmd-upstream** is the conservative DMD-facing line. It should preserve ordinary D semantics and solve portable compiler and backend problems.
 
-The distinction is recorded in [ICK's compiler-line note](https://github.com/dilapidated-shed/ick/blob/main/docs/compiler-lines.md).
+The distinction is recorded in [ICK's compiler-line note](https://github.com/isomorphisms/ick/blob/ick/docs/compiler-lines.md).
 
 An IDK rule like "widen only this operand during multiplication" is not automatically an acceptable upstream D optimization. It changes language semantics unless there is a proof that the ordinary language already permits it.
 
@@ -250,8 +250,8 @@ This connects a mathematical question to a machine without pretending one necess
 
 ## Sources
 
-- [ICK compiler lines and semantics](https://github.com/dilapidated-shed/ick/blob/main/docs/compiler-lines.md).
-- [ICK precision types](https://github.com/dilapidated-shed/ick/blob/main/docs/imprecise-types.md).
+- [ICK compiler lines and semantics](https://github.com/isomorphisms/ick/blob/ick/docs/compiler-lines.md).
+- [ICK precision types](https://github.com/isomorphisms/ick/blob/ick/docs/imprecise-types.md).
 - [Arm AAPCS32](https://github.com/ARM-software/abi-aa/blob/main/aapcs32/aapcs32.rst).
 - [Reliable vibe coding](../reliable-vibe-coding.md).
 - [Semantic operating system](../semantic-operating-system.md).

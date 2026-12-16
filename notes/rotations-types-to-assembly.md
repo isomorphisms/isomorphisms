@@ -153,7 +153,7 @@ An octahedral mapping, for example, compresses a direction before quantization. 
 
 When composing quantized rotations, there is a further choice: reconstruct and compose in a wider type, then requantize; or operate in a format with an exact finite composition law. The latter cannot be assumed for an arbitrary byte encoding.
 
-[ICK's Circle96 note](https://github.com/dilapidated-shed/ick/blob/main/docs/circle96.md) is a useful finite model. Exact operations in a 96-position model are not automatically exact operations in continuous $SO(2)$ or $SO(3)$.
+[ICK's Circle96 note](https://github.com/isomorphisms/ick/blob/ick/docs/circle96.md) is a useful finite model. Exact operations in a 96-position model are not automatically exact operations in continuous $SO(2)$ or $SO(3)$.
 
 ## The ARM32 boundary
 
@@ -173,7 +173,7 @@ A conventional Android armeabi-v7a softfp call boundary need not use the same re
 
 The [Arm AAPCS32 specification](https://github.com/ARM-software/abi-aa/blob/main/aapcs32/aapcs32.rst) is the authority for data sizes and calling rules. Do not infer them from a desktop C experiment.
 
-[ICK's ARMv7 NEON FFT qualification](https://github.com/dilapidated-shed/ick/blob/main/qualification/android-boundary/armv7-neon-fft.md) deliberately checks the instruction path and keeps its relaxed floating-point policy local. NEON use, strict IEEE semantics, and ABI conformance are separate claims.
+[ICK's ARMv7 NEON FFT qualification](https://github.com/isomorphisms/ick/blob/ick/qualification/android-boundary/armv7-neon-fft.md) deliberately checks the instruction path and keeps its relaxed floating-point policy local. NEON use, strict IEEE semantics, and ABI conformance are separate claims.
 
 The exact instruction sequence is a result of a chosen backend and target. It is not part of the abstract Rotation type.
 
@@ -217,10 +217,10 @@ The long-term goal is one comprehensible path from geometry to executable machin
 ## Sources and related work
 
 - [Arm, Procedure Call Standard for the Arm Architecture](https://github.com/ARM-software/abi-aa/blob/main/aapcs32/aapcs32.rst).
-- [ICK's low-precision type contracts](https://github.com/dilapidated-shed/ick/blob/main/docs/imprecise-types.md).
-- [ICK compiler lines: IDK and upstream DMD](https://github.com/dilapidated-shed/ick/blob/main/docs/compiler-lines.md).
+- [ICK's low-precision type contracts](https://github.com/isomorphisms/ick/blob/ick/docs/imprecise-types.md).
+- [ICK compiler lines: IDK and upstream DMD](https://github.com/isomorphisms/ick/blob/ick/docs/compiler-lines.md).
 - [High-level rotation and hyperplane notes](../rotations-and-hyperplanes.md).
 - [Machine lowering and small programs](../smaller-faster-programs.md).
-- [Spinor's provenance and Jason Hise's work](https://github.com/isomorphismes/spinor/blob/main/notes/jason-hise.md).
+- [Spinor's provenance and Jason Hise's work](https://github.com/isomorphismes/spinor/blob/spinor/notes/jason-hise.md).
 
 Credit belongs with each borrowed model. In particular, the Spinor interaction owes a substantial visual debt to **Jason Hise**. These notes propose a compiler architecture; they do not claim to reproduce his source.
