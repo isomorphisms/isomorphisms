@@ -1,12 +1,12 @@
 ## runnable programs
 
-[Compilers and assembly](compilers.md) · [Other work](#other-work) · [Project directory](projects.md)
+[Compilers and assembly](compilers.md) · [Other work](#other-work) · [Project directory](projects.md) · [Movie notes](media/README.md)
 
 ### Wegert
 
-Move the zeros and poles of a complex function and watch its phase portrait change. [Watch the demonstration](https://github.com/isomorphismes/wegert/blob/main/rendered_images/add-and-drag-two-zeros-and-two-poles.mp4?raw=1).
+Move the zeros and poles of a complex function and watch its phase portrait change. [Watch the demonstration](media/wegert.mp4?raw=1) · [0.2.0 candidate source](https://github.com/isomorphismes/wegert/tree/ab10a9e163b4be1250cc369d98901c9cc48a6501).
 
-[![Wegert demo](https://raw.githubusercontent.com/isomorphismes/wegert/main/rendered_images/add-and-drag-two-zeros-and-two-poles-preview.gif)](https://github.com/isomorphismes/wegert/blob/main/rendered_images/add-and-drag-two-zeros-and-two-poles.mp4?raw=1)
+[![Two zeros and two poles moving in a phase portrait](media/wegert.webp)](media/wegert.mp4?raw=1)
 
 <!-- software-release:wegert:begin -->
 **Wegert Android test 0.1.50** — prerelease — [Download APK](https://github.com/isomorphismes/wegert/releases/download/v0.1.50/wegert-0.1.50.apk) · [Release notes and checksum](https://github.com/isomorphismes/wegert/releases/tag/v0.1.50) · [Source](https://github.com/isomorphismes/wegert)
@@ -16,21 +16,21 @@ Elias Wegert developed this phase-portrait approach. His [*Complex Beauties* cal
 
 ### Spinor
 
-The belt trick. Compare a rotation through 2π with one through 4π. [Watch the demonstration](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-4pi-demo.mp4).
+The belt trick. Compare a rotation through 2π with one through 4π. [Watch the demonstration](media/spinor-0.1.mp4?raw=1).
 
-[![Spinor 0 → 2π → 4π animation](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-4pi-demo-preview.gif)](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-4pi-demo.mp4)
+[![Six belts twisted after one full turn and straight again after two](media/spinor-0.1.webp)](media/spinor-0.1.mp4?raw=1)
 
 <!-- software-release:spinor:begin -->
-**Spinor 0.0.1-pre.1** — prerelease — [MIRO A1 APK](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-miro-a1-armeabi-v7a.apk) · [MIRO C67 APK](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-miro-c67-arm64-v8a.apk) · [Release notes and checksums](https://github.com/isomorphismes/spinor/releases/tag/v0.0.1-pre.1) · [Source](https://github.com/isomorphismes/spinor)
+**Spinor 0.1** — prerelease — [MIRO A1 APK](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-miro-a1-armeabi-v7a.apk) · [MIRO C67 APK](https://github.com/isomorphismes/spinor/releases/download/v0.0.1-pre.1/spinor-miro-c67-arm64-v8a.apk) · [v0.0.1-pre.1 release notes and checksums](https://github.com/isomorphismes/spinor/releases/tag/v0.0.1-pre.1) · [Source](https://github.com/isomorphismes/spinor)
 <!-- software-release:spinor:end -->
 
 Jason Hise created the distinctive six-belt [*Belt Trick*](https://commons.wikimedia.org/wiki/File:Belt_Trick.ogv) and [*Antitwister*](https://commons.wikimedia.org/wiki/File:Antitwister.ogv) visualizations. This phone app implements that construction independently. [Full attribution](https://github.com/isomorphismes/spinor/blob/main/notes/jason-hise.md).
 
 ### Algebraic Variety Explorer
 
-Graph the real solutions of a polynomial equation in three variables. [Watch the demonstration](media/algebraic-variety-explorer-demo.mp4).
+Graph the real solutions of a polynomial equation in three variables. [Watch the Jacobian example from 0.1.1](media/surfer-jacobian.mp4?raw=1).
 
-[![Algebraic Variety Explorer demo](media/algebraic-variety-explorer-demo-preview.gif)](media/algebraic-variety-explorer-demo.mp4)
+[![The real zero set of the Jacobian example’s middle component](media/surfer-jacobian.webp)](media/surfer-jacobian.mp4?raw=1)
 
 <!-- software-release:algebraic-variety-explorer:begin -->
 [Source](https://github.com/isomorphismes/algebraic-variety-explorer-mobile)
@@ -40,25 +40,25 @@ Christian Stussak wrote the original Java `jsurf` ray tracer for [IMAGINARY's SU
 
 ### Pauli
 
-A view of the hydrogen 2pₓ orbital from a moving camera, rendered on the phone’s CPU. [Watch the demonstration](https://github.com/isomorphismes/pauli/blob/main/media/pauli-2px-turntable.mp4?raw=1).
+A view of the hydrogen 2pₓ orbital from a moving camera, rendered with the app’s CPU code. [Watch the demonstration](media/pauli-2px.mp4?raw=1).
 
-[![Pauli 2pₓ orbital camera turntable](https://raw.githubusercontent.com/isomorphismes/pauli/main/media/pauli-2px-turntable-preview.gif)](https://github.com/isomorphismes/pauli/blob/main/media/pauli-2px-turntable.mp4?raw=1)
+[![Camera orbit around a fixed hydrogen 2pₓ state](media/pauli-2px.webp)](media/pauli-2px.mp4?raw=1)
 
-Inspired by Dean Dauger’s [*Atom in a Box*](https://daugerresearch.com/orbitals/mac.shtml). [Source](https://github.com/isomorphismes/pauli).
+Inspired by Dean Dauger’s [*Atom in a Box*](https://daugerresearch.com/orbitals/mac.shtml). [Source · 6733e52](https://github.com/isomorphismes/pauli/tree/6733e5277eef9ec7fd062d5f7d760e6b54f65e8f).
 
 ### Fourier Voice / Florence Nightingale
 
-Fourier Voice displays the changing spectrum of sound from the microphone. This demonstration uses a recording of Florence Nightingale. [Watch the movie](https://raw.githubusercontent.com/isomorphismes/Fourier-sound/refs/heads/experiments/nightingale-fourier-movie/media/florence-nightingale-fourier-voice.mp4).
+Fourier Voice displays the changing spectrum of sound from the microphone. This demonstration uses a recording of Florence Nightingale. [Watch the movie with sound](media/nightingale.mp4?raw=1).
 
-[![Florence Nightingale Fourier Voice animated preview](https://raw.githubusercontent.com/isomorphismes/Fourier-sound/refs/heads/experiments/nightingale-fourier-movie/media/florence-nightingale-fourier-voice-preview.gif)](https://raw.githubusercontent.com/isomorphismes/Fourier-sound/refs/heads/experiments/nightingale-fourier-movie/media/florence-nightingale-fourier-voice.mp4)
+[![Fourier Voice spectrum and phase portrait of Florence Nightingale’s voice](media/nightingale.webp)](media/nightingale.mp4?raw=1)
 
-[Source](https://github.com/isomorphismes/Fourier-sound).
+[Fourier Voice 0.10.0-gpu source](https://github.com/isomorphismes/Fourier-sound/tree/2b7fe71d8f2e4862a1e2b83e465cfa2760ecb600) · [1890 recording](https://commons.wikimedia.org/wiki/File:Florence_Nightingale_voice_-_1576A_2nd_Rendition.ogg)
 
 ### Accelerometer
 
-[Watch the recorded sensor readings](https://github.com/Ashtray-Archer/utilities-android-phone-user/releases/download/accelerometer-native-v0.2.0/accelerometer-native-v0.2.0-replay.mp4).
+[Watch the recorded sensor readings](https://github.com/Ashtray-Archer/utilities-android-phone-user/releases/download/accelerometer-native-v0.2.0/accelerometer-native-v0.2.0-replay.mp4). Android identifies the 0.2.0 release as 0.1.0.
 
-[![Accelerometer sensor-data replay](https://github.com/Ashtray-Archer/utilities-android-phone-user/releases/download/accelerometer-native-v0.2.0/accelerometer-native-v0.2.0-replay.gif)](https://github.com/Ashtray-Archer/utilities-android-phone-user/releases/download/accelerometer-native-v0.2.0/accelerometer-native-v0.2.0-replay.mp4)
+[![Replay of recorded X, Y and Z acceleration in m/s²](media/accelerometer-0.2.0.gif)](https://github.com/Ashtray-Archer/utilities-android-phone-user/releases/download/accelerometer-native-v0.2.0/accelerometer-native-v0.2.0-replay.mp4)
 
 <!-- software-release:accelerometer:begin -->
 **Accelerometer native 0.2.0** — [Download APK](https://github.com/Ashtray-Archer/utilities-android-phone-user/releases/download/accelerometer-native-v0.2.0/accelerometer-native-v0.2.0.apk) · [Release notes and provenance](https://github.com/Ashtray-Archer/utilities-android-phone-user/releases/tag/accelerometer-native-v0.2.0) · [Source](https://github.com/Ashtray-Archer/utilities-android-phone-user)
